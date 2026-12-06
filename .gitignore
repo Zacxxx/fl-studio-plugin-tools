@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+config/settings.json
+logs/
+dist/

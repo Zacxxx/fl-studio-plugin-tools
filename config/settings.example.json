@@ -1,0 +1,12 @@
+{
+    "prefix": "~/.local/share/fl-studio-proton",
+    "app": "~/.local/share/fl-studio-proton/pfx/drive_c/Program Files/Image-Line/FL Studio 2025",
+    "launcher": "~/.local/share/fl-studio-proton/pfx/drive_c/Program Files/Image-Line/FL Studio 2025/FL64.exe",
+    "manager": "~/.local/share/fl-studio-proton/pfx/drive_c/Program Files/Image-Line/FL Studio 2025/System/Tools/Plugin Manager/PluginManager.exe",
+    "runtime": "~/.local/share/Steam/steamapps/common/Proton - Experimental",
+    "steam": "~/.local/share/Steam",
+    "database": "~/.local/share/fl-studio-proton/pfx/drive_c/users/steamuser/Documents/Image-Line/FL Studio/Presets/Plugin database",
+    "profile_database": "~/.local/share/fl-studio-proton/pfx/drive_c/users/steamuser/Documents/Image-Line/FL Studio/Presets/Plugin database",
+    "backups": "~/.local/share/fl-studio-tools-backups",
+    "runtime_hashes": {}
+}
