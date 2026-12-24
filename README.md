@@ -2,6 +2,10 @@
 
 An early Linux utility for an existing Windows FL Studio installation under Proton. It can run plugin installers in the same prefix, import extracted 64-bit Windows VST2/VST3 files, open FL Studio’s Plugin Manager, and inventory plugin files and scan records.
 
+## Start here
+
+Read the [complete FL Studio on Ubuntu and Linux guide](docs/fl-studio-linux.md) for a fresh installation, audio/MIDI, VSTs, sample libraries, updates and troubleshooting. A tested Proton upgrade from 11.0-2e to 11.0-3 resolves the external VST drag-and-drop mouse lock in Dig and Tessel on the reference setup. See the [release notes](CHANGELOG.md) and [website edition of the guide](https://www.zachari.xyz/blog/fl-studio-linux/).
+
 ## Set up the alpha
 
 You need Python 3.11+, rsync, a dedicated initialized Proton prefix, and your own FL Studio installation. Install Zenity for the optional graphical menu. This repository distributes the utility source. Install FL Studio, your plugins, and Proton separately.
@@ -19,7 +23,7 @@ You need Python 3.11+, rsync, a dedicated initialized Proton prefix, and your ow
    python3 src/fl_studio_tools.py inventory
    ```
 
-Set `FL_STUDIO_TOOLS_CONFIG` to use a different settings file. Leave `runtime_hashes` empty unless you want to pin specific Proton files by SHA-256.
+Set `FL_STUDIO_TOOLS_CONFIG` to use a different settings file. The example configuration pins the verified Steam Proton 11.0-3 x86-64 build. Copy your installed Proton build to a private location with `python3 scripts/pin_proton.py SOURCE DESTINATION` and put its emitted `runtime` and `runtime_hashes` settings in your config. This keeps Steam updates separate from the DAW. If using a different build, test it before adopting it.
 
 ## Commands
 

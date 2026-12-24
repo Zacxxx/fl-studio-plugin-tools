@@ -3,10 +3,16 @@
     "app": "~/.local/share/fl-studio-proton/pfx/drive_c/Program Files/Image-Line/FL Studio 2025",
     "launcher": "~/.local/share/fl-studio-proton/pfx/drive_c/Program Files/Image-Line/FL Studio 2025/FL64.exe",
     "manager": "~/.local/share/fl-studio-proton/pfx/drive_c/Program Files/Image-Line/FL Studio 2025/System/Tools/Plugin Manager/PluginManager.exe",
-    "runtime": "~/.local/share/Steam/steamapps/common/Proton - Experimental",
+    "runtime": "~/.local/share/fl-studio-tools/runtime/Proton-11.0-3",
     "steam": "~/.local/share/Steam",
     "database": "~/.local/share/fl-studio-proton/pfx/drive_c/users/steamuser/Documents/Image-Line/FL Studio/Presets/Plugin database",
     "profile_database": "~/.local/share/fl-studio-proton/pfx/drive_c/users/steamuser/Documents/Image-Line/FL Studio/Presets/Plugin database",
     "backups": "~/.local/share/fl-studio-tools-backups",
-    "runtime_hashes": {}
+    "runtime_hashes": {
+        "version": "1f68285f189c64c48bb54cd5ac778b0d16512d4a01b8092eab51a3ec671f7d89",
+        "proton": "35ba91bd4b541cd964c94c54fc6c11a856402a0646475c7bf60ffc222ad3e847",
+        "files/bin/wineserver": "064d5ea938a80664227427fbdf091d1bf2f12330f01ff91f71cf71b5170a2423",
+        "files/lib/wine/x86_64-windows/ole32.dll": "d50fb9c7dbf4941b42b622257deebaaa1951e13933391f770257be860ae52b82",
+        "files/lib/wine/x86_64-unix/winex11.so": "3fa6ac24c059ee4e0421d78d7c8be697bfcc53421ad70f88912d1bcf328a1815"
+    }
 }
